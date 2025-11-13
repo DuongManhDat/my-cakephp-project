@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/myapp/src" isTestSource="false" packagePrefix="App\" />
+      <sourceFolder url="file://$MODULE_DIR$/myapp/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/myapp/tests" isTestSource="true" packagePrefix="App\Test\" />
+      <sourceFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/cakephp/tests" isTestSource="true" packagePrefix="Cake\Test\" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/brick/varexporter" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/authentication" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/authorization" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/bake" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/cakephp" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/cakephp-codesniffer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/chronos" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/debug_kit" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/migrations" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/plugin-installer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/cakephp/twig-view" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/dealerdirect/phpcodesniffer-composer-installer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/doctrine/sql-formatter" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/jasny/twig-extensions" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/josegonzalez/dotenv" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/justinrainbow/json-schema" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/laminas/laminas-diactoros" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/laminas/laminas-httphandlerrunner" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/league/container" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/m1/env" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/marc-mabe/php-enum" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/mobiledetect/mobiledetectlib" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/myclabs/deep-copy" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/nikic/php-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phar-io/manifest" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phar-io/version" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpstan/phpdoc-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpunit/php-code-coverage" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpunit/php-file-iterator" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpunit/php-invoker" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpunit/php-text-template" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpunit/php-timer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/phpunit/phpunit" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/cache" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/clock" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/container" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/http-client" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/http-factory" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/http-message" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/http-server-handler" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/http-server-middleware" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/log" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/psr/simple-cache" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/react/promise" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/robmorgan/phinx" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/cli-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/code-unit" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/code-unit-reverse-lookup" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/comparator" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/complexity" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/diff" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/environment" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/exporter" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/global-state" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/lines-of-code" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/object-enumerator" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/object-reflector" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/recursion-context" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/type" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/sebastian/version" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/seld/jsonlint" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/seld/phar-utils" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/seld/signal-handler" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/slevomat/coding-standard" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/squizlabs/php_codesniffer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/staabm/side-effects-detector" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/config" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/console" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/deprecation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/filesystem" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/finder" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-ctype" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-intl-grapheme" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-intl-normalizer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-mbstring" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-php73" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-php80" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/polyfill-php81" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/process" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/service-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/symfony/string" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/theseer/tokenizer" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/twig/markdown-extra" />
+      <excludeFolder url="file://$MODULE_DIR$/myapp/vendor/twig/twig" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
